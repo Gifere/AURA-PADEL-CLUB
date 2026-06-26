@@ -1,0 +1,327 @@
+:root{
+  color-scheme: light;
+  --aura-midnight: #0b192c;
+  --aura-midnight-soft: #101f36;
+  --aura-beige: #f5eae0;
+  --aura-beige-soft: #ead8c0;
+  --aura-accent: #c6a46a;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+}
+
+body{
+  background:
+    radial-gradient(1100px 560px at 15% 0%, rgba(198,164,106,0.12), transparent 58%),
+    radial-gradient(900px 500px at 85% 15%, rgba(245,234,224,0.08), transparent 55%),
+    linear-gradient(180deg, var(--aura-midnight) 0%, var(--aura-midnight-soft) 100%);
+  color: var(--aura-beige);
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+  opacity:0.06;
+  background:
+    linear-gradient(transparent 0%, transparent 100%),
+    repeating-linear-gradient(0deg, rgba(11,25,44,0.06) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(90deg, rgba(11,25,44,0.04) 0 1px, transparent 1px 48px);
+  mix-blend-mode:multiply;
+}
+
+main, header, footer{
+  position:relative;
+  z-index:1;
+}
+
+.glass-panel{
+  background: rgba(11,25,44,0.82);
+  border: 1px solid rgba(245,234,224,0.18);
+  backdrop-filter: blur(12px);
+}
+
+.aura-card{
+  transition: all .3s ease;
+}
+
+.aura-card:hover{
+  transform: translateY(-5px);
+  border-color: rgba(245,234,224,0.38);
+  box-shadow: 0 0 0 1px rgba(245,234,224,0.2), 0 22px 46px rgba(0,0,0,0.5);
+}
+
+.aura-img{
+  transform: scale(1);
+  transition: transform .8s cubic-bezier(.2,.7,.2,1), filter .8s cubic-bezier(.2,.7,.2,1);
+  will-change: transform;
+}
+
+.aura-img-wrap:hover .aura-img{
+  transform: scale(1.06);
+  filter: saturate(1.05) contrast(1.02);
+}
+
+.fade-section{
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1);
+}
+
+.fade-section.is-visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.aura-shimmer{
+  position: relative;
+  overflow:hidden;
+}
+
+.aura-shimmer::after{
+  content:"";
+  position:absolute;
+  inset:-120%;
+  background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,0.09) 48%, transparent 60%);
+  transform: translateX(-35%);
+  transition: transform .85s cubic-bezier(.2,.7,.2,1);
+  pointer-events:none;
+}
+
+.aura-shimmer:hover::after{
+  transform: translateX(35%);
+}
+
+.aura-btn{
+  transition: all .3s ease;
+}
+
+.aura-btn:hover{
+  transform: scale(1.05);
+}
+
+/* Premium page-load motion */
+@keyframes fadeInUp{
+  from{
+    opacity:0;
+    transform: translateY(18px);
+  }
+  to{
+    opacity:1;
+    transform: translateY(0);
+  }
+}
+
+h1, h2, h3, .glass-panel, .aura-card, .aura-btn{
+  animation: fadeInUp .6s ease-out both;
+}
+
+.aura-glow{
+  box-shadow: 0 0 15px rgba(198,164,106,0.45);
+}
+
+.aura-logo-link{
+  display:inline-flex;
+  align-items:center;
+}
+
+.aura-nav-logo{
+  max-height:70px;
+  width:auto;
+  object-fit:contain;
+  mix-blend-mode: screen;
+}
+
+/* Fallback logo rendering even without JS */
+header nav > a:first-of-type{
+  position: relative;
+  min-height: 70px;
+}
+
+header nav > a:first-of-type span{
+  display:none !important;
+}
+
+header nav > a:first-of-type::before{
+  content:"";
+  display:block;
+  width:220px;
+  height:70px;
+  background: url("assets/images/logo.png") no-repeat center / contain;
+  mix-blend-mode: screen;
+}
+
+@media (max-width: 640px){
+  header nav > a:first-of-type::before{
+    width:170px;
+    height:56px;
+  }
+}
+
+.hero-video-bg{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+}
+
+.hero-video-overlay{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  z-index:-1;
+  background: rgba(11, 25, 44, 0.75);
+}
+
+.hero-video-content{
+  position:relative;
+  z-index:1;
+}
+
+.aura-content-photo{
+  width:100%;
+  height:100%;
+  max-height:460px;
+  object-fit:cover;
+  border-radius:16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.facility-gallery{
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px){
+  .facility-gallery{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px){
+  .facility-gallery{
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.facility-photo{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  border-radius:16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.facility-photo:hover{
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.32);
+}
+
+/* Global palette overrides so all pages inherit midnight + beige */
+.bg-aura-bg,
+.bg-\[\#121212\],
+.bg-\[\#111111\],
+.bg-\[\#101010\],
+.bg-\[\#0b0f1a\]{
+  background-color: var(--aura-midnight) !important;
+}
+
+.bg-aura-bgSoft,
+.bg-\[\#1E1E1E\]{
+  background-color: var(--aura-midnight-soft) !important;
+}
+
+.text-aura-text,
+.text-white{
+  color: var(--aura-beige) !important;
+}
+
+.text-aura-muted{
+  color: var(--aura-beige-soft) !important;
+}
+
+.text-aura-neon,
+.text-aura-cyan{
+  color: var(--aura-beige) !important;
+}
+
+.bg-aura-neon{
+  background-color: var(--aura-beige) !important;
+  color: var(--aura-midnight) !important;
+  border: 1px solid rgba(245,234,224,0.7) !important;
+}
+
+.hover\:bg-\[\#e4ff4d\]:hover,
+.hover\:bg-aura-neon:hover{
+  background-color: var(--aura-beige-soft) !important;
+  color: var(--aura-midnight) !important;
+}
+
+.border-aura-neon,
+.border-aura-neon\/60,
+.border-aura-cyan{
+  border-color: rgba(245,234,224,0.72) !important;
+}
+
+.shadow-glow{
+  box-shadow: 0 0 15px rgba(245,234,224,0.3) !important;
+}
+
+/* Ensure navigation, language toggles and header links remain readable */
+nav a,
+nav button,
+#mobile-menu a,
+#mobile-menu button{
+  color: var(--aura-beige) !important;
+}
+
+/* Make all body copy and long-form content readable on dark sections */
+p, li, label, small, span{
+  color: inherit;
+}
+
+/* Secondary/outline buttons should also pop on midnight cards */
+.border-white,
+.border-white\/70,
+.border-white\/30,
+.border-white\/20,
+.border-white\/10{
+  border-color: rgba(245,234,224,0.7) !important;
+}
+
+.hover\:text-black:hover{
+  color: var(--aura-midnight) !important;
+}
+
+@media (prefers-reduced-motion: reduce){
+  .fade-section{transition:none; opacity:1; transform:none;}
+  .aura-card, .aura-img, .aura-btn{transition:none;}
+  .aura-btn:hover{transform:none;}
+  .aura-shimmer::after{display:none;}
+}
+
+.marquee-track{
+  display:flex;
+  width:max-content;
+  animation: marquee 26s linear infinite;
+}
+
+@keyframes marquee{
+  0%{ transform: translateX(0); }
+  100%{ transform: translateX(-50%); }
+}
+

@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA PADEL CLUB | Premium Padel Experience</title>
+    <meta
+      name="description"
+      content="AURA PADEL CLUB — Premium padel destination with state-of-the-art courts, elite coaching, tournaments, VIP membership and a community driven by energy."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              aura: {
+                bg: '#121212',
+                bgSoft: '#1E1E1E',
+                neon: '#CCFF00',
+                cyan: '#00F0FF',
+                text: '#FFFFFF',
+                muted: '#B3B3B3'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              heading: ['Montserrat', 'system-ui', 'sans-serif']
+            },
+            boxShadow: {
+              glow: '0 0 15px rgba(204, 255, 0, 0.4)'
+            }
+          }
+        }
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="aura.css" />
+    <script src="aura.js" defer></script>
+  </head>
+  <body class="text-aura-text antialiased">
+    <header class="fixed top-0 inset-x-0 z-50">
+      <nav
+        class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between glass-panel"
+        aria-label="Primary navigation"
+      >
+        <a href="index-en.html#hero" class="flex items-center gap-2" data-nav="home" data-nav-hash="#hero">
+          <span class="font-heading text-lg tracking-[0.24em] uppercase font-extrabold text-aura-neon">Aura</span>
+          <span class="font-heading text-lg tracking-[0.24em] uppercase font-medium text-aura-text">Padel</span>
+        </a>
+
+        <button
+          id="mobile-menu-toggle"
+          class="lg:hidden inline-flex items-center justify-center rounded-md border border-white/20 px-3 py-2 text-sm font-medium uppercase tracking-[0.18em] text-aura-text hover:bg-aura-neon hover:text-black transition-all duration-300"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          type="button"
+        >
+          <span class="sr-only">Open menu</span>
+          <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+        <div class="hidden lg:flex items-center gap-10 text-[0.8rem] font-medium uppercase tracking-[0.22em] text-aura-muted">
+          <a href="facilities-en.html" data-nav="facilities" class="hover:text-aura-neon transition-colors">Facilities</a>
+          <a href="academies-en.html" data-nav="academies" class="hover:text-aura-neon transition-colors">Academies</a>
+          <a href="tournaments-en.html" data-nav="tournaments" class="hover:text-aura-neon transition-colors">Tournaments</a>
+          <a href="pricing-en.html" data-nav="pricing" class="hover:text-aura-neon transition-colors">Pricing</a>
+          <a href="contact-en.html" data-nav="contact" class="hover:text-aura-neon transition-colors">Contact</a>
+        </div>
+
+        <div class="hidden lg:flex items-center gap-3">
+          <div class="inline-flex items-center rounded-md border border-white/10 bg-black/20 p-1">
+            <button
+              data-lang="el"
+              type="button"
+              class="aura-btn rounded-[4px] border px-3 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] border-white/20 text-aura-muted"
+              aria-label="Greek"
+              aria-pressed="false"
+            >
+              EL
+            </button>
+            <button
+              data-lang="en"
+              type="button"
+              class="aura-btn rounded-[4px] border px-3 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] border-white/20 text-aura-muted"
+              aria-label="English"
+              aria-pressed="true"
+            >
+              EN
+            </button>
+          </div>
+          <a
+            href="index-en.html#booking"
+            data-nav="home"
+            data-nav-hash="#booking"
+            class="aura-btn aura-shimmer inline-flex items-center justify-center px-5 py-2.5 text-[0.8rem] font-semibold uppercase tracking-[0.22em] bg-aura-neon text-black shadow-glow hover:bg-[#e4ff4d] transition-all duration-300"
+            aria-label="Book a court now"
+          >
+            Book now
+          </a>
+        </div>
+      </nav>
+
+      <div id="mobile-menu" class="lg:hidden hidden bg-[#121212] border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 pb-4 pt-2 space-y-2 text-xs font-medium uppercase tracking-[0.2em] text-aura-muted">
+          <div class="flex items-center justify-between py-2">
+            <span class="text-[0.65rem] uppercase tracking-[0.28em] text-aura-muted">Language</span>
+            <div class="inline-flex items-center rounded-md border border-white/10 bg-black/20 p-1">
+              <button
+                data-lang="el"
+                type="button"
+                class="aura-btn rounded-[4px] border px-3 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] border-white/20 text-aura-muted"
+                aria-label="Greek"
+                aria-pressed="false"
+              >
+                EL
+              </button>
+              <button
+                data-lang="en"
+                type="button"
+                class="aura-btn rounded-[4px] border px-3 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] border-white/20 text-aura-muted"
+                aria-label="English"
+                aria-pressed="true"
+              >
+                EN
+              </button>
+            </div>
+          </div>
+          <a href="facilities-en.html" data-nav="facilities" class="block py-2 hover:text-aura-neon">Facilities</a>
+          <a href="academies-en.html" data-nav="academies" class="block py-2 hover:text-aura-neon">Academies</a>
+          <a href="tournaments-en.html" data-nav="tournaments" class="block py-2 hover:text-aura-neon">Tournaments</a>
+          <a href="pricing-en.html" data-nav="pricing" class="block py-2 hover:text-aura-neon">Pricing</a>
+          <a href="contact-en.html" data-nav="contact" class="block py-2 hover:text-aura-neon">Contact</a>
+          <a
+            href="index-en.html#booking"
+            data-nav="home"
+            data-nav-hash="#booking"
+            class="mt-3 inline-flex w-full items-center justify-center px-4 py-2 text-[0.75rem] font-semibold uppercase tracking-[0.22em] bg-aura-neon text-black shadow-glow hover:bg-[#e4ff4d] hover:scale-105 transition-all duration-300"
+            aria-label="Book a court now (mobile)"
+          >
+            Book now
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="pt-24">
+      <section id="hero" class="relative min-h-[90vh] flex items-stretch overflow-hidden">
+        <video autoplay loop muted playsinline class="hero-video-bg" poster="assets/images/bg-4.png">
+          <source src="assets/images/14597479_3840_2160_60fps.mp4" type="video/mp4" />
+          <source src="https://videos.pexels.com/video-files/7978544/7978544-uhd_2560_1440_25fps.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-video-overlay"></div>
+
+        <div class="hero-video-content w-full">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center lg:items-end min-h-[90vh] pb-20 gap-16">
+            <div class="w-full lg:w-2/3 space-y-6 fade-section" data-animate>
+              <p class="text-xs font-semibold uppercase tracking-[0.3em] text-aura-cyan">Premium padel club · Athens</p>
+              <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-extrabold uppercase tracking-tight text-white max-w-3xl">
+                Feel the energy. Own the court.
+              </h1>
+              <p class="text-sm sm:text-base md:text-lg text-aura-muted max-w-2xl">
+                Welcome to AURA PADEL CLUB — a premium padel destination in the city. Elite facilities, certified coaches,
+                and a community that moves with intensity.
+              </p>
+              <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                <a
+                  href="#booking"
+                  class="aura-btn aura-shimmer inline-flex items-center justify-center px-7 py-3 text-[0.8rem] font-semibold uppercase tracking-[0.22em] bg-aura-neon text-black shadow-glow hover:bg-[#e4ff4d]"
+                  aria-label="Book a court"
+                >
+                  Book a court
+                </a>
+                <a
+                  href="facilities-en.html"
+                  data-nav="facilities"
+                  class="aura-btn inline-flex items-center justify-center px-7 py-3 text-[0.8rem] font-semibold uppercase tracking-[0.22em] border border-white text-white hover:bg-white hover:text-black"
+                >
+                  Explore the club
+                </a>
+              </div>
+            </div>
+
+            <div class="w-full lg:w-1/3 flex justify-end fade-section" data-animate>
+              <div class="glass-panel aura-card rounded-xl p-5 w-full max-w-xs space-y-4 border-white/10">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs uppercase tracking-[0.22em] text-aura-muted">Today at AURA</span>
+                  <span class="inline-flex items-center rounded-full bg-white/5 px-3 py-1 text-[0.65rem] uppercase tracking-[0.22em] text-aura-neon">
+                    Live sessions
+                  </span>
+                </div>
+                <div class="space-y-3 text-sm text-aura-muted">
+                  <div class="flex items-center justify-between">
+                    <span>Prime Court 1</span>
+                    <span class="text-[0.7rem] uppercase tracking-[0.18em] text-aura-cyan">Matchplay</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span>AURA Adults</span>
+                    <span class="text-[0.7rem] uppercase tracking-[0.18em] text-aura-neon">Academy</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span>Corporate Social</span>
+                    <span class="text-[0.7rem] uppercase tracking-[0.18em] text-aura-muted">Tonight 20:30</span>
+                  </div>
+                </div>
+                <a
+                  href="tournaments-en.html"
+                  data-nav="tournaments"
+                  class="aura-btn mt-4 inline-flex w-full items-center justify-center rounded-[4px] border border-aura-cyan px-4 py-2 text-[0.75rem] font-semibold uppercase tracking-[0.22em] text-aura-cyan hover:bg-aura-cyan hover:text-black"
+                >
+                  Next tournaments
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center fade-section" data-animate>
+          <div class="space-y-4">
+            <p class="text-xs uppercase tracking-[0.3em] text-aura-cyan">WHAT IS PADEL</p>
+            <p class="text-sm sm:text-base text-aura-muted leading-relaxed">
+              Padel was invented in Mexico in 1969. It is a sport that combines action, fun and social interaction.
+              It blends elements of squash, tennis and beach racquet games. It is suitable for players of all ages and
+              skill levels because it is quick and easy to learn.
+            </p>
+          </div>
+          <div class="aura-img-wrap">
+            <img
+              src="assets/images/padel-intro.png"
+              alt="AURA Padel players and court setup"
+              class="aura-content-photo aura-img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="AURA stats" class="border-t border-b border-white/10 bg-[#181818]/90">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center fade-section" data-animate id="stats-section">
+            <div class="space-y-1">
+              <p class="text-2xl md:text-3xl font-heading font-extrabold text-aura-neon"><span class="js-stat" data-target="6">0</span></p>
+              <p class="text-[0.75rem] uppercase tracking-[0.22em] text-aura-muted">State-of-the-art courts</p>
+            </div>
+            <div class="space-y-1">
+              <p class="text-2xl md:text-3xl font-heading font-extrabold text-aura-neon"><span class="js-stat" data-target="15">0</span>+</p>
+              <p class="text-[0.75rem] uppercase tracking-[0.22em] text-aura-muted">Tournaments / year</p>
+            </div>
+            <div class="space-y-1">
+              <p class="text-2xl md:text-3xl font-heading font-extrabold text-aura-neon"><span class="js-stat" data-target="500">0</span>+</p>
+              <p class="text-[0.75rem] uppercase tracking-[0.22em] text-aura-muted">Active members</p>
+            </div>
+            <div class="space-y-1">
+              <p class="text-2xl md:text-3xl font-heading font-extrabold text-aura-neon"><span class="js-stat" data-target="12">0</span></p>
+              <p class="text-[0.75rem] uppercase tracking-[0.22em] text-aura-muted">Pro coaches</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="facilities" class="py-24 px-4 sm:px-6 lg:px-8 bg-aura-bgSoft">
+        <div class="max-w-7xl mx-auto fade-section" data-animate>
+          <header class="max-w-3xl mb-12">
+            <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold uppercase tracking-tight text-white mb-4">
+              Premium padel experience
+            </h2>
+            <p class="text-aura-muted text-sm sm:text-base">
+              Designed to elevate the entire journey — before, during and after your match.
+            </p>
+          </header>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <article class="glass-panel aura-card rounded-xl p-6 flex flex-col gap-4">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-aura-neon/10 text-aura-neon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M8 10h8M8 14h4" />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-bold uppercase tracking-tight text-white">WPT-spec Courts</h3>
+              <p class="text-sm text-aura-muted">
+                6 panoramic courts with next-gen Mondo turf, anti-glare LED lighting and safety glass — built for elite play.
+              </p>
+            </article>
+
+            <article class="glass-panel aura-card rounded-xl p-6 flex flex-col gap-4">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-aura-neon/10 text-aura-neon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path d="M4 6h16v10H4z" />
+                  <path d="M4 10h16" />
+                  <circle cx="8" cy="15" r="1" />
+                  <circle cx="16" cy="15" r="1" />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-bold uppercase tracking-tight text-white">AURA Lounge & Café</h3>
+              <p class="text-sm text-aura-muted">
+                Post-match downtime done right: specialty coffee, energy smoothies, healthy bites and Premier Padel on screen.
+              </p>
+            </article>
+
+            <article class="glass-panel aura-card rounded-xl p-6 flex flex-col gap-4">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-aura-neon/10 text-aura-neon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path d="M6 4h12l-1 9H7z" />
+                  <path d="M9 13v4M15 13v4M8 18h8" />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-bold uppercase tracking-tight text-white">Pro-Shop</h3>
+              <p class="text-sm text-aura-muted">
+                Gear up like a pro: Nox, Bullpadel, Babolat racquets, apparel and accessories at premium member rates.
+              </p>
+            </article>
+
+            <article class="glass-panel aura-card rounded-xl p-6 flex flex-col gap-4">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-aura-neon/10 text-aura-neon">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <rect x="5" y="4" width="14" height="16" rx="2" />
+                  <path d="M9 4v4M15 4v4" />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-bold uppercase tracking-tight text-white">Locker Rooms</h3>
+              <p class="text-sm text-aura-muted">
+                Modern locker rooms with personal lockers, premium amenities and spotless standards — every day.
+              </p>
+            </article>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 md:grid-cols-12 gap-6">
+            <div class="md:col-span-7 aura-img-wrap overflow-hidden rounded-2xl border border-white/10">
+              <img class="aura-img h-[320px] sm:h-[420px] w-full object-cover" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=2400&q=80" alt="Premium courts" loading="lazy" />
+            </div>
+            <div class="md:col-span-5 grid grid-cols-1 gap-6">
+              <div class="aura-img-wrap overflow-hidden rounded-2xl border border-white/10">
+                <img class="aura-img h-[200px] w-full object-cover" src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=2400&q=80" alt="Café and lounge" loading="lazy" />
+              </div>
+              <div class="aura-img-wrap overflow-hidden rounded-2xl border border-white/10">
+                <img class="aura-img h-[200px] w-full object-cover" src="https://images.unsplash.com/photo-1526481280695-3c687fd543c0?auto=format&fit=crop&w=2400&q=80" alt="Modern interiors" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <p class="text-sm text-aura-muted max-w-2xl">Premium is in the details: lighting, materials, cleanliness and flow.</p>
+            <a
+              href="facilities-en.html"
+              data-nav="facilities"
+              class="aura-btn inline-flex items-center justify-center rounded-[4px] border border-aura-cyan px-6 py-3 text-[0.8rem] font-semibold uppercase tracking-[0.24em] text-aura-cyan hover:bg-aura-cyan hover:text-black"
+            >
+              View all facilities
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="booking" class="py-24 px-4 sm:px-6 lg:px-8 bg-[#141414]">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 items-start fade-section" data-animate>
+          <div class="space-y-4">
+            <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold uppercase tracking-tight text-white">
+              Book your court in 1 minute
+            </h2>
+            <p class="text-sm sm:text-base text-aura-muted max-w-xl">
+              Pick a date, time and player count — confirm in seconds. Availability updates in real time.
+            </p>
+          </div>
+
+          <div class="glass-panel aura-card rounded-2xl p-6 sm:p-8 space-y-6 w-full">
+            <div class="space-y-3">
+              <p class="text-xs uppercase tracking-[0.3em] text-aura-muted">1. Date</p>
+              <div class="flex gap-2 overflow-x-auto pb-1">
+                <button type="button" class="date-btn whitespace-nowrap rounded-[4px] border border-aura-neon/50 bg-aura-neon/10 px-3 py-2 text-[0.75rem] font-medium uppercase tracking-[0.2em] text-aura-neon hover:bg-aura-neon hover:text-black transition-all duration-300" data-date="today" aria-pressed="true">
+                  Today
+                </button>
+                <button type="button" class="date-btn whitespace-nowrap rounded-[4px] border border-white/20 bg-white/5 px-3 py-2 text-[0.75rem] font-medium uppercase tracking-[0.2em] text-aura-muted hover:bg-aura-neon hover:text-black hover:border-aura-neon transition-all duration-300" data-date="tomorrow" aria-pressed="false">
+                  Tomorrow
+                </button>
+                <button type="button" class="date-btn whitespace-nowrap rounded-[4px] border border-white/20 bg-white/5 px-3 py-2 text-[0.75rem] font-medium uppercase tracking-[0.2em] text-aura-muted hover:bg-aura-neon hover:text-black hover:border-aura-neon transition-all duration-300" data-date="weekend" aria-pressed="false">
+                  Weekend
+                </button>
+                <button type="button" class="date-btn whitespace-nowrap rounded-[4px] border border-white/20 bg-white/5 px-3 py-2 text-[0.75rem] font-medium uppercase tracking-[0.2em] text-aura-muted hover:bg-aura-neon hover:text-black hover:border-aura-neon transition-all duration-300" data-date="next-week" aria-pressed="false">
+                  Next week
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <p class="text-xs uppercase tracking-[0.3em] text-aura-muted">2. Time</p>
+              <div class="grid grid-cols-3 gap-2 text-[0.8rem]">
+                <button type="button" class="time-btn rounded-[4px] border border-red-500/60 bg-red-500/20 px-3 py-2 font-medium text-red-400 cursor-not-allowed text-center" data-time="17:00" data-status="sold-out" aria-disabled="true">
+                  17:00
+                  <span class="block text-[0.6rem] uppercase tracking-[0.18em]">Sold out</span>
+                </button>
+                <button type="button" class="time-btn rounded-[4px] border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 font-medium text-emerald-300 hover:bg-emerald-400 hover:text-black transition-all duration-300 text-center" data-time="18:30" data-status="available" aria-pressed="false">
+                  18:30
+                  <span class="block text-[0.6rem] uppercase tracking-[0.18em]">Available</span>
+                </button>
+                <button type="button" class="time-btn rounded-[4px] border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 font-medium text-emerald-300 hover:bg-emerald-400 hover:text-black transition-all duration-300 text-center" data-time="20:00" data-status="available" aria-pressed="false">
+                  20:00
+                  <span class="block text-[0.6rem] uppercase tracking-[0.18em]">Available</span>
+                </button>
+                <button type="button" class="time-btn rounded-[4px] border border-red-500/60 bg-red-500/20 px-3 py-2 font-medium text-red-400 cursor-not-allowed text-center" data-time="21:30" data-status="sold-out" aria-disabled="true">
+                  21:30
+                  <span class="block text-[0.6rem] uppercase tracking-[0.18em]">Sold out</span>
+                </button>
+                <button type="button" class="time-btn rounded-[4px] border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 font-medium text-emerald-300 hover:bg-emerald-400 hover:text-black transition-all duration-300 text-center" data-time="22:00" data-status="available" aria-pressed="false">
+                  22:00
+                  <span class="block text-[0.6rem] uppercase tracking-[0.18em]">Available</span>
+                </button>
+                <button type="button" class="time-btn rounded-[4px] border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 font-medium text-emerald-300 hover:bg-emerald-400 hover:text-black transition-all duration-300 text-center" data-time="23:00" data-status="available" aria-pressed="false">
+                  23:00
+                  <span class="block text-[0.6rem] uppercase tracking-[0.18em]">Available</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <p class="text-xs uppercase tracking-[0.3em] text-aura-muted">3. Players</p>
+              <label class="flex-1">
+                <span class="sr-only">Number of players</span>
+                <select id="players-select" class="w-full rounded-[4px] border border-white/20 bg-black/40 px-3 py-2 text-sm text-aura-text focus:outline-none focus:ring-2 focus:ring-aura-neon">
+                  <option value="">Select</option>
+                  <option value="2">2 players</option>
+                  <option value="4">4 players</option>
+                </select>
+              </label>
+            </div>
+
+            <button
+              id="booking-confirm"
+              type="button"
+              class="aura-btn aura-shimmer mt-2 inline-flex w-full items-center justify-center rounded-[4px] bg-aura-neon px-6 py-3 text-[0.85rem] font-semibold uppercase tracking-[0.26em] text-black aura-glow hover:bg-[#e4ff4d]"
+              aria-label="Confirm booking"
+            >
+              Confirm booking
+            </button>
+            <p id="booking-error" class="hidden text-xs text-red-400">Please choose date, time and players to continue.</p>
+          </div>
+        </div>
+
+        <div id="booking-success-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/70 px-4" role="alertdialog" aria-modal="true" aria-labelledby="booking-success-title">
+          <div class="glass-panel rounded-2xl max-w-md w-full p-6 space-y-4">
+            <h3 id="booking-success-title" class="font-heading text-xl font-bold uppercase tracking-tight text-white">Booking submitted</h3>
+            <p id="booking-success-details" class="text-sm text-aura-muted">Your booking was completed successfully.</p>
+            <button id="booking-success-close" type="button" class="aura-btn mt-2 inline-flex w-full items-center justify-center rounded-[4px] border border-aura-neon bg-aura-neon/10 px-4 py-2 text-[0.8rem] font-semibold uppercase tracking-[0.22em] text-aura-neon hover:bg-aura-neon hover:text-black">
+              Close
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="academies" class="py-24 px-4 sm:px-6 lg:px-8 bg-aura-bgSoft">
+        <div class="max-w-7xl mx-auto fade-section" data-animate>
+          <header class="max-w-3xl mb-12">
+            <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold uppercase tracking-tight text-white mb-4">
+              Learn from the best
+            </h2>
+            <p class="text-aura-muted text-sm sm:text-base">Whatever your level, our certified coaches will elevate your game.</p>
+          </header>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <article class="glass-panel aura-card rounded-xl p-6 flex flex-col gap-4">
+              <h3 class="font-heading text-lg font-bold uppercase tracking-tight text-white">AURA Adults</h3>
+              <p class="text-sm text-aura-muted">Small groups of 3–4. Technique, tactics and matchplay scenarios — structured for weekly progress.</p>
+            </article>
+            <article class="glass-panel aura-card rounded-xl p-6 flex flex-col gap-4">
+              <h3 class="font-heading text-lg font-bold uppercase tracking-tight text-white">AURA Kids</h3>
+              <p class="text-sm text-aura-muted">Ages 6–15. Fun, discipline and love for the sport in a safe, encouraging environment.</p>
+            </article>
+            <article class="glass-panel aura-card rounded-xl p-6 flex flex-col gap-4">
+              <h3 class="font-heading text-lg font-bold uppercase tracking-tight text-white">Personal Training</h3>
+              <p class="text-sm text-aura-muted">1-on-1 coaching with full focus on your weaknesses — a tailored plan with measurable goals.</p>
+            </article>
+          </div>
+          <a href="academies-en.html" data-nav="academies" class="aura-btn inline-flex items-center justify-center rounded-[4px] border border-aura-neon bg-transparent px-6 py-3 text-[0.8rem] font-semibold uppercase tracking-[0.24em] text-aura-neon hover:bg-aura-neon hover:text-black">
+            Explore coaching
+          </a>
+        </div>
+      </section>
+
+      <section id="tournaments" class="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-[#050816] via-[#020617] to-[#111827]">
+        <div class="max-w-7xl mx-auto fade-section" data-animate>
+          <header class="max-w-3xl mb-12">
+            <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold uppercase tracking-tight text-white mb-4">Raise the competition</h2>
+            <p class="text-aura-muted text-sm sm:text-base">Weekly events, Americanos, corporate formats and Friday social mixers.</p>
+          </header>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            <article class="lg:col-span-2 glass-panel aura-card rounded-2xl p-8 flex flex-col justify-between">
+              <div class="flex justify-between items-start gap-4 mb-6">
+                <div>
+                  <p class="text-xs uppercase tracking-[0.3em] text-aura-cyan mb-2">Next Event</p>
+                  <h3 class="font-heading text-2xl md:text-3xl font-extrabold uppercase tracking-tight text-white">AURA OPEN Spring 2026</h3>
+                  <p class="mt-3 text-sm text-aura-muted">Categories: Men/Women/Mixed (Levels 1–3). Prizes over €1,500.</p>
+                </div>
+                <div class="text-right text-xs text-aura-muted">
+                  <p>Registration closes</p>
+                  <p class="font-semibold text-aura-neon">April 10, 2026</p>
+                </div>
+              </div>
+              <div class="grid grid-cols-4 gap-4 mb-6 text-center">
+                <div class="rounded-xl bg-white/5 py-3">
+                  <p class="text-lg md:text-2xl font-heading font-extrabold text-aura-neon" id="countdown-days">00</p>
+                  <p class="text-[0.65rem] uppercase tracking-[0.22em] text-aura-muted">Days</p>
+                </div>
+                <div class="rounded-xl bg-white/5 py-3">
+                  <p class="text-lg md:text-2xl font-heading font-extrabold text-aura-neon" id="countdown-hours">00</p>
+                  <p class="text-[0.65rem] uppercase tracking-[0.22em] text-aura-muted">Hours</p>
+                </div>
+                <div class="rounded-xl bg-white/5 py-3">
+                  <p class="text-lg md:text-2xl font-heading font-extrabold text-aura-neon" id="countdown-minutes">00</p>
+                  <p class="text-[0.65rem] uppercase tracking-[0.22em] text-aura-muted">Mins</p>
+                </div>
+                <div class="rounded-xl bg-white/5 py-3">
+                  <p class="text-lg md:text-2xl font-heading font-extrabold text-aura-neon" id="countdown-seconds">00</p>
+                  <p class="text-[0.65rem] uppercase tracking-[0.22em] text-aura-muted">Secs</p>
+                </div>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-4 items-center justify-between">
+                <p class="text-xs sm:text-sm text-aura-muted max-w-md">We host corporate events, Americanos and social mixers every Friday.</p>
+                <a href="contact-en.html#contact" data-nav="contact" data-nav-hash="#contact" class="aura-btn aura-shimmer inline-flex items-center justify-center rounded-[4px] bg-aura-neon px-6 py-3 text-[0.8rem] font-semibold uppercase tracking-[0.24em] text-black aura-glow hover:bg-[#e4ff4d]">
+                  Register
+                </a>
+              </div>
+            </article>
+            <article class="glass-panel aura-card rounded-2xl p-6 space-y-3">
+              <h3 class="font-heading text-lg font-bold uppercase tracking-tight text-white">More formats</h3>
+              <ul class="space-y-2 text-sm text-aura-muted">
+                <li>· Weekly Americanos with themed formats.</li>
+                <li>· Corporate events &amp; team building packages.</li>
+                <li>· Friday social mixers with after-match vibe.</li>
+                <li>· Junior events for AURA Kids.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="mt-10">
+            <a href="tournaments-en.html" data-nav="tournaments" class="aura-btn inline-flex items-center justify-center rounded-[4px] border border-aura-cyan px-6 py-3 text-[0.8rem] font-semibold uppercase tracking-[0.24em] text-aura-cyan hover:bg-aura-cyan hover:text-black">
+              View tournaments
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="py-24 px-4 sm:px-6 lg:px-8 bg-aura-bgSoft">
+        <div class="max-w-7xl mx-auto fade-section" data-animate>
+          <header class="max-w-3xl mb-10">
+            <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold uppercase tracking-tight text-white mb-4">Pricing</h2>
+            <p class="text-aura-muted text-sm sm:text-base">Pay-as-you-play or VIP membership with benefits.</p>
+          </header>
+
+          <div class="flex items-center gap-3 mb-8 text-xs font-semibold uppercase tracking-[0.22em] text-aura-muted">
+            <span>Pay-as-you-play</span>
+            <button id="pricing-toggle" type="button" class="relative inline-flex h-8 w-16 items-center rounded-full border border-white/20 bg-black/60 px-1 transition-colors duration-300" aria-label="Toggle pricing mode">
+              <span id="pricing-toggle-thumb" class="inline-block h-6 w-6 rounded-full bg-aura-neon shadow-glow transform transition-transform duration-300"></span>
+            </button>
+            <span class="text-aura-neon" id="pricing-mode-label">AURA VIP Members</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-[2fr,1.4fr] gap-8 items-start">
+            <div class="glass-panel aura-card rounded-2xl p-6 sm:p-8 space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="rounded-xl bg-black/40 border border-white/10 p-4 flex flex-col justify-between">
+                  <div class="mb-3">
+                    <p class="text-xs uppercase tracking-[0.26em] text-aura-muted mb-1">Off-peak</p>
+                    <p class="text-[0.7rem] uppercase tracking-[0.2em] text-aura-muted">(07:00 - 16:00)</p>
+                  </div>
+                  <div>
+                    <p class="text-2xl font-heading font-extrabold text-white">€24</p>
+                    <p class="text-[0.7rem] uppercase tracking-[0.2em] text-aura-muted">/ 1.5 hours</p>
+                  </div>
+                </div>
+                <div class="rounded-xl bg-black/60 border border-aura-neon/60 p-4 flex flex-col justify-between">
+                  <div class="mb-3">
+                    <p class="text-xs uppercase tracking-[0.26em] text-aura-neon mb-1">Peak</p>
+                    <p class="text-[0.7rem] uppercase tracking-[0.2em] text-aura-muted">(16:00 - 23:30)</p>
+                  </div>
+                  <div>
+                    <p class="text-2xl font-heading font-extrabold text-aura-neon">€40</p>
+                    <p class="text-[0.7rem] uppercase tracking-[0.2em] text-aura-muted">/ 1.5 hours</p>
+                  </div>
+                </div>
+                <div class="rounded-xl bg-black/40 border border-white/10 p-4 flex flex-col justify-between">
+                  <div class="mb-3">
+                    <p class="text-xs uppercase tracking-[0.26em] text-aura-muted mb-1">Equipment</p>
+                  </div>
+                  <div class="space-y-1">
+                    <p class="text-sm text-aura-muted">Racquet <span class="font-semibold text-white">€3</span></p>
+                    <p class="text-sm text-aura-muted">Balls (purchase) <span class="font-semibold text-white">€4</span></p>
+                  </div>
+                </div>
+              </div>
+              <p class="text-xs text-aura-muted">Prices are per court for 1.5 hours, independent of player count.</p>
+            </div>
+
+            <aside id="vip-card" class="glass-panel aura-card rounded-2xl p-6 sm:p-8 border-aura-neon/60 shadow-glow space-y-5">
+              <p class="text-xs uppercase tracking-[0.3em] text-aura-neon">AURA VIP Membership Card</p>
+              <h3 class="font-heading text-2xl font-extrabold uppercase tracking-tight text-white">Become VIP</h3>
+              <p class="text-sm text-aura-muted">
+                VIP membership is <span class="font-semibold text-white">€50/month</span>. Get <span class="font-semibold text-white">20% off</span> all bookings,
+                <span class="font-semibold text-white">10% off</span> Pro‑Shop and book <span class="font-semibold text-white">2 weeks earlier</span>.
+              </p>
+              <a href="pricing-en.html" data-nav="pricing" class="aura-btn aura-shimmer inline-flex items-center justify-center rounded-[4px] bg-aura-neon px-6 py-3 text-[0.8rem] font-semibold uppercase tracking-[0.24em] text-black aura-glow hover:bg-[#e4ff4d]">
+                Join
+              </a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="Reviews" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#111111]">
+        <div class="max-w-7xl mx-auto fade-section" data-animate>
+          <div class="overflow-hidden glass-panel rounded-2xl px-6 sm:px-10 py-8 sm:py-10">
+            <div class="marquee-track gap-10">
+              <div class="flex gap-10">
+                <figure class="max-w-md">
+                  <blockquote class="text-sm sm:text-base text-aura-text">“Hands down the best courts in the area. Lighting is perfect and the turf quality is unreal.”</blockquote>
+                  <figcaption class="mt-3 text-xs uppercase tracking-[0.24em] text-aura-muted">George A.</figcaption>
+                </figure>
+                <figure class="max-w-md">
+                  <blockquote class="text-sm sm:text-base text-aura-text">“The café vibe after the match is incredible. The coaches are true pros and helped me a lot.”</blockquote>
+                  <figcaption class="mt-3 text-xs uppercase tracking-[0.24em] text-aura-muted">Maria P.</figcaption>
+                </figure>
+                <figure class="max-w-md">
+                  <blockquote class="text-sm sm:text-base text-aura-text">“Events and tournaments are next level. It feels like a real club, not just courts.”</blockquote>
+                  <figcaption class="mt-3 text-xs uppercase tracking-[0.24em] text-aura-muted">Nikos S.</figcaption>
+                </figure>
+              </div>
+              <div class="flex gap-10">
+                <figure class="max-w-md">
+                  <blockquote class="text-sm sm:text-base text-aura-text">“Hands down the best courts in the area. Lighting is perfect and the turf quality is unreal.”</blockquote>
+                  <figcaption class="mt-3 text-xs uppercase tracking-[0.24em] text-aura-muted">George A.</figcaption>
+                </figure>
+                <figure class="max-w-md">
+                  <blockquote class="text-sm sm:text-base text-aura-text">“The café vibe after the match is incredible. The coaches are true pros and helped me a lot.”</blockquote>
+                  <figcaption class="mt-3 text-xs uppercase tracking-[0.24em] text-aura-muted">Maria P.</figcaption>
+                </figure>
+                <figure class="max-w-md">
+                  <blockquote class="text-sm sm:text-base text-aura-text">“Events and tournaments are next level. It feels like a real club, not just courts.”</blockquote>
+                  <figcaption class="mt-3 text-xs uppercase tracking-[0.24em] text-aura-muted">Nikos S.</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 bg-aura-bgSoft">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start fade-section" data-animate>
+          <div class="space-y-6">
+            <header>
+              <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold uppercase tracking-tight text-white mb-4">Let’s play</h2>
+              <p class="text-sm sm:text-base text-aura-muted max-w-xl">
+                Book your next court, ask about academies or plan your event at AURA.
+              </p>
+            </header>
+            <div class="space-y-2 text-sm text-aura-muted">
+              <p><span class="font-semibold text-white">Address:</span> Leoforos Athlitismou 12, Athens</p>
+              <p><span class="font-semibold text-white">Phone:</span> +30 210 1234567</p>
+              <p><span class="font-semibold text-white">Email:</span> hello@aurapadel.gr</p>
+              <p><span class="font-semibold text-white">Hours:</span> Mon–Sun: 07:00 - 23:30</p>
+            </div>
+
+          </div>
+
+          <div class="h-[320px] sm:h-[380px] lg:h-full rounded-2xl overflow-hidden border border-white/10">
+            <iframe
+              title="AURA PADEL CLUB map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d23.72753831564489!3d37.97552797972457!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDU4JzMzLjkiTiAyM8KwNDMnMzkuMSJF!5e0!3m2!1sel!2sgr!4v1700000000000"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              class="w-full h-full grayscale contrast-125"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#101010] border-t border-white/10 pt-16 pb-8 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 pb-10">
+        <div class="space-y-3">
+          <div class="font-heading text-xl tracking-[0.24em] uppercase font-extrabold text-aura-neon">Aura Padel Club</div>
+          <p class="text-sm text-aura-muted max-w-xs">The Ultimate Padel Experience — premium facilities, elite coaching and a community built around energy.</p>
+        </div>
+        <div class="text-sm space-y-3">
+          <h3 class="font-heading text-xs font-bold uppercase tracking-[0.26em] text-white">Quick links</h3>
+          <ul class="space-y-1 text-aura-muted">
+            <li><a href="index-en.html#hero" data-nav="home" data-nav-hash="#hero" class="hover:text-aura-neon transition-colors">Home</a></li>
+            <li><a href="facilities-en.html" data-nav="facilities" class="hover:text-aura-neon transition-colors">Facilities</a></li>
+            <li><a href="pricing-en.html" data-nav="pricing" class="hover:text-aura-neon transition-colors">Pricing</a></li>
+            <li><a href="contact-en.html#contact" data-nav="contact" data-nav-hash="#contact" class="hover:text-aura-neon transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="text-sm space-y-3">
+          <h3 class="font-heading text-xs font-bold uppercase tracking-[0.26em] text-white">Social</h3>
+          <div class="flex gap-3">
+            <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram" class="aura-btn inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/30 text-white hover:bg-aura-neon hover:text-black">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17" cy="7" r="1" />
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook" class="aura-btn inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/30 text-white hover:bg-aura-neon hover:text-black">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path d="M14 8h3V4h-3a5 5 0 0 0-5 5v3H6v4h3v4h4v-4h3l1-4h-4v-3a1 1 0 0 1 1-1z" />
+              </svg>
+            </a>
+            <a href="https://tiktok.com" target="_blank" rel="noreferrer" aria-label="TikTok" class="aura-btn inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/30 text-white hover:bg-aura-neon hover:text-black">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.5 7.1c-1.1-.5-2-1.3-2.7-2.3-.5-.7-.8-1.5-1-2.4H12v13.3c0 .8-.3 1.5-.9 2.1-.6.6-1.3.9-2.1.9-1.6 0-3-1.3-3-3 0-1.6 1.3-3 3-3 .3 0 .7.1 1 .2V9.4c-.3 0-.7-.1-1-.1-3.6 0-6.5 2.9-6.5 6.5C2.5 19.4 5.4 22.3 9 22.3c1.7 0 3.3-.6 4.5-1.8 1.3-1.2 2-2.8 2-4.6v-7c.8.8 1.8 1.4 3 1.8V7.1z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 pt-6 mt-2">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-[0.75rem] text-aura-muted">
+          <p>© 2026 AURA PADEL CLUB. All rights reserved.</p>
+          <div class="space-x-4">
+            <a href="privacy-en.html" class="hover:text-aura-neon transition-colors">Privacy</a>
+            <a href="terms-en.html" class="hover:text-aura-neon transition-colors">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

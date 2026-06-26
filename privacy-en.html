@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy | AURA PADEL CLUB</title>
+    <meta name="description" content="AURA PADEL CLUB privacy policy: data handling, cookies and user rights." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              aura: {
+                bg: '#121212',
+                bgSoft: '#1E1E1E',
+                neon: '#CCFF00',
+                cyan: '#00F0FF',
+                text: '#FFFFFF',
+                muted: '#B3B3B3'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              heading: ['Montserrat', 'system-ui', 'sans-serif']
+            },
+            boxShadow: {
+              glow: '0 0 15px rgba(204, 255, 0, 0.4)'
+            }
+          }
+        }
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="aura.css" />
+    <script src="aura.js" defer></script>
+  </head>
+  <body class="text-aura-text antialiased">
+    <header class="fixed top-0 inset-x-0 z-50">
+      <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between glass-panel" aria-label="Primary navigation">
+        <a href="index-en.html#hero" class="flex items-center gap-2" data-nav="home" data-nav-hash="#hero">
+          <span class="font-heading text-lg tracking-[0.24em] uppercase font-extrabold text-aura-neon">Aura</span>
+          <span class="font-heading text-lg tracking-[0.24em] uppercase font-medium text-aura-text">Padel</span>
+        </a>
+        <button
+          id="mobile-menu-toggle"
+          class="lg:hidden inline-flex items-center justify-center rounded-md border border-white/20 px-3 py-2 text-sm font-medium uppercase tracking-[0.18em] text-aura-text hover:bg-aura-neon hover:text-black transition-all duration-300"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          type="button"
+        >
+          <span class="sr-only">Open menu</span>
+          <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+        <div class="hidden lg:flex items-center gap-10 text-[0.8rem] font-medium uppercase tracking-[0.22em] text-aura-muted">
+          <a href="facilities-en.html" data-nav="facilities" class="hover:text-aura-neon transition-colors">Facilities</a>
+          <a href="academies-en.html" data-nav="academies" class="hover:text-aura-neon transition-colors">Academies</a>
+          <a href="tournaments-en.html" data-nav="tournaments" class="hover:text-aura-neon transition-colors">Tournaments</a>
+          <a href="pricing-en.html" data-nav="pricing" class="hover:text-aura-neon transition-colors">Pricing</a>
+          <a href="contact-en.html" data-nav="contact" class="hover:text-aura-neon transition-colors">Contact</a>
+        </div>
+        <div class="hidden lg:flex items-center gap-3">
+          <div class="inline-flex items-center rounded-md border border-white/10 bg-black/20 p-1">
+            <button data-lang="el" type="button" class="aura-btn rounded-[4px] border px-3 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] border-white/20 text-aura-muted" aria-label="Greek" aria-pressed="false">EL</button>
+            <button data-lang="en" type="button" class="aura-btn rounded-[4px] border px-3 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] border-white/20 text-aura-muted" aria-label="English" aria-pressed="true">EN</button>
+          </div>
+          <a href="index-en.html#booking" data-nav="home" data-nav-hash="#booking" class="aura-btn aura-shimmer inline-flex items-center justify-center px-5 py-2.5 text-[0.8rem] font-semibold uppercase tracking-[0.22em] bg-aura-neon text-black shadow-glow hover:bg-[#e4ff4d] transition-all duration-300">Book now</a>
+        </div>
+      </nav>
+      <div id="mobile-menu" class="lg:hidden hidden bg-[#121212] border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 pb-4 pt-2 space-y-2 text-xs font-medium uppercase tracking-[0.2em] text-aura-muted">
+          <div class="flex items-center justify-between py-2">
+            <span class="text-[0.65rem] uppercase tracking-[0.28em] text-aura-muted">Language</span>
+            <div class="inline-flex items-center rounded-md border border-white/10 bg-black/20 p-1">
+              <button data-lang="el" type="button" class="aura-btn rounded-[4px] border px-3 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] border-white/20 text-aura-muted" aria-label="Greek" aria-pressed="false">EL</button>
+              <button data-lang="en" type="button" class="aura-btn rounded-[4px] border px-3 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.18em] border-white/20 text-aura-muted" aria-label="English" aria-pressed="true">EN</button>
+            </div>
+          </div>
+          <a href="facilities-en.html" data-nav="facilities" class="block py-2 hover:text-aura-neon">Facilities</a>
+          <a href="academies-en.html" data-nav="academies" class="block py-2 hover:text-aura-neon">Academies</a>
+          <a href="tournaments-en.html" data-nav="tournaments" class="block py-2 hover:text-aura-neon">Tournaments</a>
+          <a href="pricing-en.html" data-nav="pricing" class="block py-2 hover:text-aura-neon">Pricing</a>
+          <a href="contact-en.html" data-nav="contact" class="block py-2 hover:text-aura-neon">Contact</a>
+          <a href="index-en.html#booking" data-nav="home" data-nav-hash="#booking" class="mt-3 inline-flex w-full items-center justify-center px-4 py-2 text-[0.75rem] font-semibold uppercase tracking-[0.22em] bg-aura-neon text-black shadow-glow hover:bg-[#e4ff4d] hover:scale-105 transition-all duration-300">Book now</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="pt-28">
+      <section class="py-16 px-4 sm:px-6 lg:px-8 bg-aura-bgSoft">
+        <div class="max-w-4xl mx-auto fade-section" data-animate>
+          <p class="text-xs font-semibold uppercase tracking-[0.3em] text-aura-cyan mb-3">AURA LEGAL</p>
+          <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold uppercase tracking-tight text-white mb-4">Privacy Policy</h1>
+          <p class="text-sm sm:text-base text-aura-muted">
+            This policy explains how AURA PADEL CLUB collects, uses and protects personal data provided via our website.
+          </p>
+        </div>
+      </section>
+
+      <section class="py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto space-y-8 fade-section" data-animate>
+          <article class="glass-panel aura-card rounded-2xl p-6 sm:p-8 space-y-3">
+            <h2 class="font-heading text-xl font-extrabold uppercase tracking-tight text-white">1. Data we collect</h2>
+            <p class="text-sm text-aura-muted">
+              When you submit a contact request we may collect your name, email, phone number and message. We may also collect
+              technical information (e.g., device/browser type) for security and service quality.
+            </p>
+          </article>
+
+          <article class="glass-panel aura-card rounded-2xl p-6 sm:p-8 space-y-3">
+            <h2 class="font-heading text-xl font-extrabold uppercase tracking-tight text-white">2. How we use data</h2>
+            <p class="text-sm text-aura-muted">
+              We use your data to respond to requests, assist with bookings/programs and improve the website experience. We do
+              not sell personal data to third parties.
+            </p>
+          </article>
+
+          <article class="glass-panel aura-card rounded-2xl p-6 sm:p-8 space-y-3">
+            <h2 class="font-heading text-xl font-extrabold uppercase tracking-tight text-white">3. Cookies</h2>
+            <p class="text-sm text-aura-muted">
+              The website may use cookies or similar technologies for essential functionality and analytics. You can manage cookies
+              via your browser settings.
+            </p>
+          </article>
+
+          <article class="glass-panel aura-card rounded-2xl p-6 sm:p-8 space-y-3">
+            <h2 class="font-heading text-xl font-extrabold uppercase tracking-tight text-white">4. Security &amp; retention</h2>
+            <p class="text-sm text-aura-muted">
+              We apply reasonable technical and organizational measures to protect data. We retain data only as long as necessary
+              for the purpose collected and/or legal obligations.
+            </p>
+          </article>
+
+          <article class="glass-panel aura-card rounded-2xl p-6 sm:p-8 space-y-3">
+            <h2 class="font-heading text-xl font-extrabold uppercase tracking-tight text-white">5. Your rights</h2>
+            <p class="text-sm text-aura-muted">
+              You may request access, correction, deletion, restriction or objection to processing. Contact us at
+              <a class="text-aura-neon hover:underline" href="mailto:hello@aurapadel.gr">hello@aurapadel.gr</a>.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact-map" class="py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center opacity-20" style="background-image:url('assets/images/bg-1.png');"></div>
+        <div class="absolute inset-0 bg-[#0d0d0d]/95"></div>
+        <div class="relative max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 items-center fade-section" data-animate>
+          <div class="space-y-4">
+            <h2 class="font-heading text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-white">Contact &amp; Location</h2>
+            <div class="space-y-1 text-sm text-aura-muted">
+              <p><span class="font-semibold text-white">Address:</span> Leoforos Athlitismou 12, Athens</p>
+              <p><span class="font-semibold text-white">Phone:</span> +30 210 1234567 · <span class="font-semibold text-white">Email:</span> hello@aurapadel.gr</p>
+              <p><span class="font-semibold text-white">Hours:</span> Mon–Sun: 07:00 – 23:30</p>
+            </div>
+          </div>
+          <div class="h-[260px] sm:h-[300px] rounded-2xl overflow-hidden border border-white/10">
+            <iframe title="AURA PADEL CLUB map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d23.72753831564489!3d37.97552797972457!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDU4JzMzLjkiTiAyM8KwNDMnMzkuMSJF!5e0!3m2!1sel!2sgr!4v1700000000000" width="100%" height="100%" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full h-full grayscale contrast-125"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#101010] border-t border-white/10 pt-10 pb-8 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-[0.75rem] text-aura-muted">
+        <p>© 2026 AURA PADEL CLUB. All rights reserved.</p>
+        <div class="space-x-4">
+          <a href="privacy-en.html" class="hover:text-aura-neon transition-colors">Privacy</a>
+          <a href="terms-en.html" class="hover:text-aura-neon transition-colors">Terms</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
